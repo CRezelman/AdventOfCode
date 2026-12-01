@@ -2,7 +2,7 @@ from abc import ABC, abstractmethod
 import time
 from rich.console import Console
 from utilities.grid import Grid
-from utilities.input import read_lines, read_grid, read_line
+from utilities.input import read_ints, read_lines, read_grid, read_line
 
 console = Console()
 
@@ -14,6 +14,7 @@ class Solver(ABC):
         self.lines: list[str] = read_lines(year, day, demo, strip)
         self.grid: Grid = read_grid(year, day, demo, strip)
         self.line: str = read_line(year, day, demo, strip)
+        self.integers: list[int] = read_ints(year, day, demo, strip)
 
         console.rule(f"[bold cyan]Advent of Code {year} - Day {day} {'(Demo)' if demo else ''}[/bold cyan]")
 

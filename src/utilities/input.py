@@ -57,6 +57,11 @@ def read_lines(year: int, day: int, demo: bool = False, strip: bool = True) -> l
     return _read_or_fetch(year, day, demo, strip).splitlines()
 
 
+def read_ints(year: int, day: int, demo: bool = False, strip: bool = True) -> list[int]:
+    """Reads input as a list of integers, one per line"""
+    return [int(line) for line in read_lines(year, day, demo, strip)]
+
+
 def read_grid(year: int, day: int, demo: bool = False, strip: bool = True) -> Grid:
     """Reads input as a grid of characters"""
     return Grid([list(line) for line in read_lines(year, day, demo, strip)])
