@@ -15,7 +15,7 @@ class Day12(Solver):
             sizes.append(count)
 
         for grid in grids:
-            nr, nc, *vs = map(int, re.findall('\d+', grid))
+            nr, nc, *vs = map(int, re.findall(r'\d+', grid))
             self.part1 += nr * nc > sum( v * s for v, s in zip(vs, sizes))
 
 Day12(2025, 12).run()
