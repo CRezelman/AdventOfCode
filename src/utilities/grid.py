@@ -23,6 +23,15 @@ class Grid:
                     return (r, c)
         return None
     
+    def find_in_grid_multiple(self, condition: int | str | list) -> list[tuple[int, int]]:
+        """Search the grid for a condition exhaustively"""
+        results = []
+        for r in range(self.rows):
+            for c in range(self.cols):
+                if self.grid[r][c] == condition:
+                    results.append((r, c))
+        return results
+    
     def string_to_int(self) -> None:
         """Convert grid of strings to int"""
         self.grid = list(map(lambda row: list(map(int, row)), self.grid))
