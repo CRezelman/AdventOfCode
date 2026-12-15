@@ -1,4 +1,5 @@
--e git+https://github.com/CRezelman/AdventOfCode.git@b103c4a80d4b11b1992e92a0b77b2344bb4c3775#egg=aoc_utilities
+absl-py==2.5.1
+-e git+https://github.com/CRezelman/AdventOfCode.git@4ad6a1ee4898a4528528c93a725c7c2a60b65001#egg=aoc_utilities
 boto==2.49.0
 certifi==2025.11.12
 charset-normalizer==3.4.4
@@ -7,6 +8,7 @@ cycler==0.12.1
 dotenv==0.9.9
 fonttools==4.69.1
 idna==3.11
+immutabledict==4.3.1
 kiwisolver==1.5.1
 markdown-it-py==4.0.0
 matplotlib==3.11.2
@@ -15,7 +17,9 @@ mpmath==1.3.0
 networkx==3.6
 numpy==2.3.5
 packaging==26.4
+pandas==3.1.2
 pillow==13.0.0
+protobuf==6.33.6
 Pygments==2.19.2
 pyparsing==3.3.3
 python-dateutil==4.0.0
@@ -23,6 +27,8 @@ python-dotenv==1.2.1
 requests==2.32.5
 rich==14.2.0
 scipy==1.16.3
+sympy==1.14.0
+typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.5.0
 z3-solver==5.5.0.0
